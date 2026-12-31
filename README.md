@@ -8,8 +8,9 @@ Formerly known as "Print to PDF".
 
 ## Installation
 
-1. Download `dist/krita_printer_plugin-1.2.zip` (or the release asset from GitHub /
-   Hugging Face).
+1. Download `krita_printer_plugin-1.2.zip` from the
+   [Releases page](https://github.com/udmgrow/krita-printer-plugin/releases/latest)
+   or take `dist/krita_printer_plugin-1.2.zip` from this repository.
 2. In Krita open **Tools -> Scripts -> Import Python Plugin from File...**.
 3. Select `krita_printer_plugin-1.2.zip`.
 4. Answer **Yes** to **Enable plugins now? (Requires restart)**. If you answer No,
