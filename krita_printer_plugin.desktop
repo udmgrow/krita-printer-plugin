@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=krita_printer_plugin
+X-Python-2-Compatible=false
+X-Krita-Plugin-Version=1.2
+Name=Krita Printer Plugin
+Comment=Print any image opened in Krita to PDF or a printer with any page size
